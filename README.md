@@ -346,5 +346,4 @@ agentic-rag-assistant/
 
 [MIT](LICENSE)
 =======
-# agentic-rag-assistant
 
