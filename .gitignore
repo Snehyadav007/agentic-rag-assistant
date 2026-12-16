@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.chroma/
+data/*
+!data/.gitkeep
+eval/questions.jsonl
+.DS_Store

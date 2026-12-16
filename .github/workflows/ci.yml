@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt -r requirements-dev.txt
+      - name: Lint and format check
+        run: ruff check . && ruff format --check .
+      - name: Run tests (no API keys needed; LLM calls are mocked)
+        run: pytest -q
+      - name: Check the evaluation pipeline
+        run: python eval/run_ragas.py --dry-run

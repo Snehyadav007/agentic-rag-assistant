@@ -1,0 +1,8 @@
+{"question": "How many attention heads does the base Transformer model use?", "reference": "The base model uses h = 8 parallel attention heads."}
+{"question": "What is the model dimension d_model of the base Transformer?", "reference": "d_model is 512."}
+{"question": "What is the inner dimension of the position-wise feed-forward layers?", "reference": "The inner layer has dimensionality d_ff = 2048."}
+{"question": "Which optimizer was used to train the Transformer, and with what beta values?", "reference": "Adam with beta1 = 0.9, beta2 = 0.98 and epsilon = 1e-9."}
+{"question": "What dropout rate was used for the base model?", "reference": "P_drop = 0.1."}
+{"question": "What label smoothing value was used during training?", "reference": "Label smoothing of epsilon_ls = 0.1."}
+{"question": "What BLEU score did the big Transformer reach on WMT 2014 English-to-German?", "reference": "28.4 BLEU."}
+{"question": "How many layers are in the encoder and decoder stacks?", "reference": "Both stacks have N = 6 identical layers."}

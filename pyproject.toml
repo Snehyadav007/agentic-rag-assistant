@@ -1,0 +1,18 @@
+[project]
+name = "agentic-rag-assistant"
+version = "1.0.0"
+description = "Adaptive + corrective RAG agent over your PDFs, built with LangGraph and FastAPI"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008"]  # FastAPI's File(...) defaults are intentional
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
