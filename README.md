@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <div align="center">
 
 # 🧠 Agentic RAG Assistant
@@ -348,4 +347,4 @@ agentic-rag-assistant/
 [MIT](LICENSE)
 =======
 # agentic-rag-assistant
->>>>>>> 898e26132d61dc55291c4f46338c572476dee0ba
+
